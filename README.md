@@ -11,6 +11,11 @@
   ![CSS3](https://img.shields.io/badge/CSS3-CSS-650CAA?style=for-the-badge&logo=css3&logoColor=white)
   ![JavaScript](https://img.shields.io/badge/JavaScript-JS-31065C?style=for-the-badge&logo=javascript&logoColor=white)
   ![Responsivo](https://img.shields.io/badge/Design-Responsivo-D4AF37?style=for-the-badge)
+  ![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-08030F?style=for-the-badge&logo=github&logoColor=white)
+
+  <br>
+
+  [![Acessar catálogo](https://img.shields.io/badge/Acessar-Cat%C3%A1logo_Virtual-8A18D8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ginaaguiar.github.io/Gina-Aguiar-Catalogo/)
 
 </div>
 
@@ -36,16 +41,25 @@ Trago soluções digitais com propósito e profissionalismo, respeitando as nece
 
 Este projeto é o catálogo virtual oficial da empresa, desenvolvido para apresentar nossos serviços, valores e diferenciais, facilitando a solicitação de orçamentos pelo WhatsApp.
 
+### Acesse o catálogo virtual
+
+🔗 https://ginaaguiar.github.io/Gina-Aguiar-Catalogo/
+
 ### Funcionalidades
 
 - Design responsivo.
 - Compatibilidade com computadores, tablets e celulares.
 - Menu hambúrguer na versão mobile.
 - Navegação interativa.
+- Rolagem suave entre as seções.
+- Efeitos visuais nos botões e links.
 - Catálogo de serviços e preços.
 - Solicitação de orçamentos pelo WhatsApp.
 - Mensagens personalizadas para cada serviço.
+- Botão flutuante do WhatsApp.
 - Identidade visual própria.
+- Recursos de acessibilidade.
+- Favicon personalizado.
 
 ---
 
@@ -87,6 +101,7 @@ Este projeto é o catálogo virtual oficial da empresa, desenvolvido para aprese
 | Montserrat | Tipografia |
 | Git | Controle de versões |
 | GitHub | Armazenamento do projeto |
+| GitHub Pages | Hospedagem e publicação |
 
 ---
 
@@ -108,6 +123,18 @@ A identidade visual da marca combina tecnologia, elegância, estratégia e perso
 
 ---
 
+## 📱 Responsividade
+
+O projeto possui adaptações de layout para diferentes dispositivos.
+
+| Dispositivo | Largura da tela |
+| :--- | :--- |
+| Celulares | Abaixo de 768px |
+| Tablets | De 768px até 1024px |
+| Computadores | Acima de 1024px |
+
+---
+
 ## 📂 Estrutura do projeto
 
 ```text
@@ -125,19 +152,49 @@ Gina-Aguiar-Catalogo/
 
 ---
 
+## 🚀 Executando o projeto localmente
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/GinaAguiar/Gina-Aguiar-Catalogo.git
+```
+
+Acesse a pasta do projeto:
+
+```bash
+cd Gina-Aguiar-Catalogo
+```
+
+Abra o arquivo `index.html` no navegador.
+
+Também é possível utilizar a extensão Live Server do Visual Studio Code.
+
+---
+
 ## 📱 Contato e orçamentos
 
 Vamos transformar suas ideias em realidade?
 
 <div align="center">
 
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Solicitar_orçamento-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/558694957690)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Solicitar_or%C3%A7amento-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5586994957690)
 
 [![Instagram](https://img.shields.io/badge/Instagram-@giaguiarwolf-8A18D8?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/giaguiarwolf/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-GinaAguiar-31065C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GinaAguiar)
 
 </div>
+
+---
+
+## 🔒 Direitos autorais
+
+Este projeto foi desenvolvido por Gina Aguiar para a Gina Aguiar — Soluções Digitais.
+
+A identidade visual, logomarca e os conteúdos próprios da marca são de uso reservado, respeitados os direitos de terceiros.
+
+A disponibilização pública deste repositório não representa autorização geral para reprodução, distribuição ou utilização comercial da identidade visual da empresa.
 
 ---
 
